@@ -201,7 +201,7 @@ span{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    flex: 1 1 248px;
+    flex: 0 1 248px;
 }
 
 .get-started__wrapper>div:nth-child(2){
